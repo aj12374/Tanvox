@@ -14,7 +14,7 @@
   right: 0;
   z-index: 1000;
   padding: 18px 0;
-  transition: padding 0.5s var(--ease), transform 0.6s var(--ease);
+  
 }
 
 .tanvox-layout-navbar-nav::before {
@@ -25,7 +25,7 @@
   backdrop-filter: blur(18px) saturate(1.4);
   -webkit-backdrop-filter: blur(18px) saturate(1.4);
   border-bottom: 1px solid var(--line);
-  opacity: 0;
+  
   transition: opacity 0.5s var(--ease);
 }
 
@@ -37,9 +37,7 @@
   opacity: 1;
 }
 
-.tanvox-layout-navbar-nav.tanvox-layout-navbar-is-hidden {
-  transform: translateY(-110%);
-}
+
 
 .tanvox-layout-navbar-nav-inner {
   position: relative;
