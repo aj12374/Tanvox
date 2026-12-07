@@ -1,0 +1,63 @@
+
+
+ .tanvox-about-mission-vision-container {
+  width: 100%;
+  max-width: var(--maxw);
+  margin: 0 auto;
+  padding: 0 var(--pad);
+}
+
+.tanvox-about-mission-vision-section-sm {
+  padding: clamp(64px, 9vw, 100px) 0;
+}
+
+.tanvox-about-mission-vision-mvv {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.tanvox-about-mission-vision-mvv-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 48px;
+  min-height: 300px;
+  padding: clamp(26px, 3vw, 38px);
+  border-radius: var(--radius);
+  background: var(--surface);
+  border: 1px solid var(--line);
+}
+
+.tanvox-about-mission-vision-mvv-card .tanvox-about-mission-vision-k {
+  font-family: var(--mono);
+  font-size: 12px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--red-2);
+}
+
+.tanvox-about-mission-vision-mvv-card p {
+  font-size: clamp(1.2rem, 1.7vw, 1.55rem);
+  line-height: 1.35;
+  letter-spacing: -0.025em;
+}
+
+.tanvox-about-mission-vision-mvv-card.tanvox-about-mission-vision-featured {
+  background: var(--red);
+  border-color: var(--red);
+}
+
+.tanvox-about-mission-vision-mvv-card.tanvox-about-mission-vision-featured .tanvox-about-mission-vision-k {
+  color: rgba(255, 255, 255, 0.8);
+}
+
+@media (max-width: 960px) {
+  .tanvox-about-mission-vision-mvv {
+    grid-template-columns: 1fr;
+  }
+  .tanvox-about-mission-vision-mvv-card {
+    min-height: 0;
+    gap: 28px;
+  }
+}

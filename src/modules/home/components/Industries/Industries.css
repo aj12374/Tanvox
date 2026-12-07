@@ -1,0 +1,745 @@
+
+
+ .tanvox-home-industries-container {
+  width: 100%;
+  max-width: var(--maxw);
+  margin: 0 auto;
+  padding: 0 var(--pad);
+}
+.tanvox-home-industries-section {
+  padding: clamp(96px, 14vw, 100px) 0;
+  position: relative;
+}
+.tanvox-home-industries-serif {
+  font-family: var(--serif);
+  font-style: italic;
+  font-weight: 400;
+  letter-spacing: -0.01em;
+}
+.tanvox-home-industries-h2 {
+  font-size: clamp(2.3rem, 5.6vw, 4.8rem);
+  line-height: 1;
+  letter-spacing: -0.045em;
+  font-weight: 600;
+  max-width: 16ch;
+}
+.tanvox-home-industries-h2 em {
+  color: var(--red-2);
+}
+.js .tanvox-home-industries-reveal {
+  opacity: 0;
+  transform: translateY(40px);
+}
+@media (max-width: 640px) {
+  .tanvox-home-industries-section {
+    padding: 88px 0;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .js .tanvox-home-industries-reveal {
+    opacity: 1;
+    transform: none;
+  }
+}
+/* ---------- Industries ---------- */
+.tanvox-home-industries-industries {
+  overflow: clip;
+}
+
+.tanvox-home-industries-ind-head {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: clamp(48px, 6vw, 80px);
+}
+
+.tanvox-home-industries-ind-list {
+  border-top: 1px solid var(--line);
+}
+
+.tanvox-home-industries-ind-row {
+  position: relative;
+  display: grid;
+  grid-template-columns: 56px 1fr 40px;
+  align-items: center;
+  column-gap: 20px;
+  padding: clamp(18px, 2.2vw, 28px) 0;
+  border-bottom: 1px solid var(--line);
+  cursor: pointer;
+  isolation: isolate;
+  outline: none;
+}
+
+.tanvox-home-industries-ind-row::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(90deg, color-mix(in srgb, var(--rc, #fff) 14%, transparent), transparent 70%);
+  transform: scaleY(0);
+  transform-origin: bottom;
+  transition: transform 0.5s var(--ease);
+}
+
+.tanvox-home-industries-ind-row:hover::before,
+.tanvox-home-industries-ind-row.tanvox-home-industries-is-active::before,
+.tanvox-home-industries-ind-row:focus-visible::before {
+  transform: scaleY(1);
+}
+
+.tanvox-home-industries-ind-row:focus-visible {
+  box-shadow: inset 0 0 0 2px var(--red-2);
+}
+
+.tanvox-home-industries-ind-num {
+  font-family: var(--mono);
+  font-size: 13px;
+  color: var(--muted);
+  padding-left: 6px;
+}
+
+.tanvox-home-industries-ind-text {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 0;
+}
+
+.tanvox-home-industries-ind-name {
+  font-size: clamp(1.6rem, 3.6vw, 3.2rem);
+  font-weight: 500;
+  letter-spacing: -0.045em;
+  line-height: 1;
+  transition: transform 0.6s var(--ease), color 0.4s;
+}
+
+.tanvox-home-industries-ind-desc {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.tanvox-home-industries-ind-row:hover .tanvox-home-industries-ind-name,
+.tanvox-home-industries-ind-row.tanvox-home-industries-is-active .tanvox-home-industries-ind-name {
+  transform: translateX(14px);
+  color: #fff;
+}
+
+.tanvox-home-industries-ind-arrow {
+  font-size: 22px;
+  color: var(--muted);
+  transition: transform 0.5s var(--ease), color 0.4s;
+  justify-self: end;
+  padding-right: 6px;
+}
+
+.tanvox-home-industries-ind-row:hover .tanvox-home-industries-ind-arrow,
+.tanvox-home-industries-ind-row.tanvox-home-industries-is-active .tanvox-home-industries-ind-arrow {
+  transform: rotate(45deg);
+  color: var(--rc, var(--red-2));
+}
+
+.tanvox-home-industries-ind-ui {
+  grid-column: 1 / -1;
+  margin-top: 18px;
+  max-width: 520px;
+}
+
+/* device stage (desktop, JS-enhanced) */
+.tanvox-home-industries-ind-stage {
+  display: none;
+}
+
+@media (min-width: 961px) {
+  .tanvox-home-industries-ind-enhanced .tanvox-home-industries-ind-wrap {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(380px, 0.85fr);
+    gap: clamp(40px, 5vw, 88px);
+    align-items: start;
+  }
+  .tanvox-home-industries-ind-enhanced .tanvox-home-industries-ind-row .tanvox-home-industries-ind-ui {
+    display: none;
+  }
+  .tanvox-home-industries-ind-enhanced .tanvox-home-industries-ind-name {
+    font-size: clamp(1.5rem, 2.7vw, 2.6rem);
+  }
+  .tanvox-home-industries-ind-enhanced .tanvox-home-industries-ind-row:not(.tanvox-home-industries-is-active) .tanvox-home-industries-ind-name {
+    color: #6a7080;
+  }
+  .tanvox-home-industries-ind-enhanced .tanvox-home-industries-ind-stage {
+    display: block;
+    position: sticky;
+    top: max(96px, calc(50vh - 270px));
+  }
+}
+
+.tanvox-home-industries-ind-stage::before {
+  content: "";
+  position: absolute;
+  inset: 8% -8% 0;
+  z-index: -1;
+  border-radius: 50%;
+  background: radial-gradient(
+    closest-side,
+    color-mix(in srgb, var(--c, #e3263b) 45%, transparent),
+    transparent
+  );
+  filter: blur(40px);
+  opacity: 0.55;
+  transition: background 0.6s var(--ease);
+}
+
+.tanvox-home-industries-ind-device {
+  border-radius: 22px;
+  padding: 10px;
+  background: rgba(16, 19, 28, 0.75);
+  border: 1px solid var(--line-2);
+  backdrop-filter: blur(14px);
+  box-shadow: 0 50px 100px -40px rgba(0, 0, 0, 0.9);
+}
+
+.tanvox-home-industries-dev-bar {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 6px 12px;
+}
+
+.tanvox-home-industries-dev-bar i {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: #2a2e3a;
+}
+
+.tanvox-home-industries-dev-bar i:nth-child(1) {
+  background: #ff5f57;
+}
+
+.tanvox-home-industries-dev-bar i:nth-child(2) {
+  background: #febc2e;
+}
+
+.tanvox-home-industries-dev-bar i:nth-child(3) {
+  background: #28c840;
+}
+
+.tanvox-home-industries-dev-url {
+  margin: 0 auto;
+  padding: 5px 16px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.06);
+  font-family: var(--mono);
+  font-size: 12px;
+  color: var(--muted);
+}
+
+.tanvox-home-industries-dev-url b {
+  color: var(--text);
+  font-weight: 500;
+}
+
+.tanvox-home-industries-dev-screens {
+  display: grid;
+}
+
+.tanvox-home-industries-dev-screen {
+  grid-area: 1 / 1;
+  opacity: 0;
+  visibility: hidden;
+}
+
+.tanvox-home-industries-dev-screen.tanvox-home-industries-on {
+  opacity: 1;
+  visibility: visible;
+}
+
+.tanvox-home-industries-dev-screen .tanvox-home-industries-ui {
+  height: 100%;
+  align-content: start;
+}
+
+.tanvox-home-industries-dev-caption {
+  margin-top: 16px;
+  text-align: center;
+  font-family: var(--mono);
+  font-size: 12px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.tanvox-home-industries-dev-caption span {
+  color: var(--text);
+}
+
+/* ---- mini app UI kit ---- */
+.tanvox-home-industries-ui {
+  --c: #e3263b;
+  display: grid;
+  gap: 10px;
+  padding: 16px;
+  border-radius: 14px;
+  background: #f4f5f9;
+  color: #0b0d12;
+  font-size: 12.5px;
+  line-height: 1.35;
+  font-variant-numeric: tabular-nums;
+}
+
+.tanvox-home-industries-ui b {
+  font-weight: 600;
+}
+
+.tanvox-home-industries-ui-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  padding: 2px 2px 4px;
+}
+
+.tanvox-home-industries-ui-title {
+  font-weight: 700;
+  font-size: 15px;
+  letter-spacing: -0.02em;
+}
+
+.tanvox-home-industries-ui-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--c);
+  background: color-mix(in srgb, var(--c) 13%, #fff);
+  white-space: nowrap;
+}
+
+.tanvox-home-industries-ui-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 6px 12px;
+  border-radius: 6px;
+  background: var(--c);
+  color: #fff;
+  font-size: 11px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.tanvox-home-industries-ui-btn.tanvox-home-industries-sm {
+  padding: 4px 8px;
+  font-size: 10px;
+}
+
+.tanvox-home-industries-ui-pill .tanvox-home-industries-live {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: currentColor;
+  animation: tanvox-home-industries-blink 1.4s steps(2) infinite;
+}
+
+@keyframes tanvox-home-industries-blink {
+  50% {
+    opacity: 0;
+  }
+}
+
+.tanvox-home-industries-ui-card {
+  background: #fff;
+  border-radius: 11px;
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  box-shadow: 0 1px 2px rgba(11, 13, 18, 0.05), 0 8px 18px -10px rgba(11, 13, 18, 0.18);
+  min-width: 0;
+}
+
+.tanvox-home-industries-ui-grid2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.tanvox-home-industries-ui-k {
+  font-size: 11px;
+  color: #6b7080;
+}
+
+.tanvox-home-industries-ui-v {
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  line-height: 1.15;
+}
+
+.tanvox-home-industries-ui-v small {
+  font-size: 11px;
+  font-weight: 500;
+  color: #6b7080;
+  letter-spacing: 0;
+}
+
+.tanvox-home-industries-ui-up {
+  font-size: 11px;
+  font-weight: 600;
+  color: #16a34a;
+}
+
+.tanvox-home-industries-ui-row-sb {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+}
+
+.tanvox-home-industries-ui-row-sb > div {
+  display: flex;
+  flex-direction: column;
+}
+
+.tanvox-home-industries-ui-bar {
+  height: 6px;
+  border-radius: 3px;
+  background: #eceef3;
+  overflow: hidden;
+  margin: 4px 0;
+}
+
+.tanvox-home-industries-ui-bar i {
+  display: block;
+  height: 100%;
+  width: var(--w);
+  border-radius: 3px;
+  background: var(--c);
+  transform-origin: 0 50%;
+}
+
+.tanvox-home-industries-ui-bar.tanvox-home-industries-warn i {
+  background: #f59e0b;
+}
+
+.tanvox-home-industries-warn-t {
+  color: #d97706 !important;
+  font-weight: 600;
+}
+
+.tanvox-home-industries-ui-list {
+  gap: 0;
+  padding: 4px 12px;
+}
+
+.tanvox-home-industries-ui-li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 0;
+  border-top: 1px solid #eef0f4;
+}
+
+.tanvox-home-industries-ui-li:first-child {
+  border-top: 0;
+}
+
+.tanvox-home-industries-ui-li .tanvox-home-industries-r {
+  margin-left: auto;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.tanvox-home-industries-ui-li .tanvox-home-industries-r.tanvox-home-industries-pos {
+  color: #16a34a;
+}
+
+.tanvox-home-industries-ui-av {
+  flex-shrink: 0;
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  font-size: 10px;
+  font-weight: 700;
+  color: #fff;
+  background: var(--a, var(--c));
+}
+
+.tanvox-home-industries-ui-av.tanvox-home-industries-lg {
+  width: 36px;
+  height: 36px;
+  font-size: 12px;
+}
+
+.tanvox-home-industries-tag {
+  padding: 3px 8px;
+  border-radius: 999px;
+  font-size: 10.5px;
+}
+
+.tanvox-home-industries-tag.tanvox-home-industries-ok {
+  color: #15803d;
+  background: #dcfce7;
+}
+
+.tanvox-home-industries-tag.tanvox-home-industries-bad {
+  color: #b91c1c;
+  background: #fee2e2;
+}
+
+.tanvox-home-industries-ui-ccard {
+  position: relative;
+  border-radius: 11px;
+  padding: 12px;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 92px;
+  overflow: hidden;
+  background: radial-gradient(120% 120% at 100% 0%, #ff6b78 0%, transparent 45%),
+    linear-gradient(135deg, #9e1b2a, #1e2c6b);
+}
+
+.tanvox-home-industries-ui-ccard .tanvox-home-industries-chip {
+  width: 26px;
+  height: 19px;
+  border-radius: 4px;
+  background: linear-gradient(135deg, #f5d27a, #b88a2e);
+}
+
+.tanvox-home-industries-cc-num {
+  font-family: var(--mono);
+  font-size: 13px;
+  letter-spacing: 0.08em;
+}
+
+.tanvox-home-industries-cc-meta {
+  display: flex;
+  justify-content: space-between;
+  font-size: 10px;
+  opacity: 0.85;
+}
+
+.tanvox-home-industries-ecg {
+  width: 100%;
+  height: 32px;
+  margin-top: 4px;
+}
+
+.tanvox-home-industries-ecg polyline {
+  fill: none;
+  stroke: var(--c);
+  stroke-width: 2;
+  stroke-linejoin: round;
+  stroke-dasharray: 240;
+  animation: tanvox-home-industries-ecg 2.4s linear infinite;
+}
+
+@keyframes tanvox-home-industries-ecg {
+  from {
+    stroke-dashoffset: 240;
+  }
+  to {
+    stroke-dashoffset: -240;
+  }
+}
+
+.tanvox-home-industries-ui-appt {
+  flex-direction: row;
+  align-items: center;
+  gap: 10px;
+}
+
+.tanvox-home-industries-ui-appt > div {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-width: 0;
+}
+
+.tanvox-home-industries-area {
+  width: 100%;
+  height: 70px;
+  margin-top: 8px;
+}
+
+.tanvox-home-industries-area .tanvox-home-industries-fill {
+  fill: color-mix(in srgb, var(--c) 16%, transparent);
+}
+
+.tanvox-home-industries-area .tanvox-home-industries-line {
+  fill: none;
+  stroke: var(--c);
+  stroke-width: 2;
+  stroke-linejoin: round;
+  vector-effect: non-scaling-stroke;
+}
+
+.tanvox-home-industries-ui-prod b {
+  font-size: 12px;
+  margin-top: 4px;
+}
+
+.tanvox-home-industries-ui-price {
+  font-weight: 700;
+}
+
+.tanvox-home-industries-prod-img {
+  height: 64px;
+  border-radius: 8px;
+  position: relative;
+  overflow: hidden;
+}
+
+.tanvox-home-industries-prod-img.tanvox-home-industries-p1 {
+  background: linear-gradient(135deg, #fde68a, #f59e0b);
+}
+
+.tanvox-home-industries-prod-img.tanvox-home-industries-p2 {
+  background: linear-gradient(135deg, #e0e7ff, #6366f1);
+}
+
+.tanvox-home-industries-prod-img i {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%) rotate(-12deg);
+  width: 56%;
+  height: 34%;
+  border-radius: 40% 60% 30% 50%;
+  background: rgba(255, 255, 255, 0.85);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+}
+
+.tanvox-home-industries-prod-img.tanvox-home-industries-p2 i {
+  width: 30%;
+  height: 56%;
+  border-radius: 10px;
+  transform: translate(-50%, -50%);
+  background: #1f2937;
+  box-shadow: 0 0 0 4px rgba(255, 255, 255, 0.7);
+}
+
+.tanvox-home-industries-ui-steps {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 4px;
+  margin-top: 8px;
+  font-size: 10.5px;
+  color: #9ca3af;
+}
+
+.tanvox-home-industries-ui-steps span {
+  padding-top: 10px;
+  border-top: 3px solid #e5e7eb;
+}
+
+.tanvox-home-industries-ui-steps .tanvox-home-industries-on {
+  border-color: var(--c);
+  color: #0b0d12;
+}
+
+.tanvox-home-industries-ui-steps .tanvox-home-industries-cur {
+  font-weight: 700;
+}
+
+.tanvox-home-industries-ui-courses {
+  gap: 8px;
+}
+
+.tanvox-home-industries-ui-ring-card {
+  flex-direction: row;
+  align-items: center;
+  gap: 10px;
+}
+
+.tanvox-home-industries-ui-ring-card > div {
+  display: flex;
+  flex-direction: column;
+}
+
+.tanvox-home-industries-ui-ring {
+  width: 48px;
+  height: 48px;
+  transform: rotate(-90deg);
+  flex-shrink: 0;
+}
+
+.tanvox-home-industries-ui-ring circle {
+  fill: none;
+  stroke: #eceef3;
+  stroke-width: 4;
+}
+
+.tanvox-home-industries-ui-ring .tanvox-home-industries-val {
+  stroke: var(--c);
+  stroke-linecap: round;
+  stroke-dasharray: calc(var(--p) * 1) 100;
+}
+
+.tanvox-home-industries-ui-gauge {
+  align-items: center;
+  text-align: center;
+  gap: 0;
+}
+
+.tanvox-home-industries-ui-gauge svg {
+  width: 100%;
+  max-width: 120px;
+  height: auto;
+}
+
+.tanvox-home-industries-g-bg,
+.tanvox-home-industries-g-val {
+  fill: none;
+  stroke-width: 9;
+  stroke-linecap: round;
+}
+
+.tanvox-home-industries-g-bg {
+  stroke: #eceef3;
+}
+
+.tanvox-home-industries-g-val {
+  stroke: var(--c);
+  stroke-dasharray: calc(var(--p) * 1.32) 200;
+}
+
+.tanvox-home-industries-ui-gauge .tanvox-home-industries-ui-v {
+  margin-top: -18px;
+}
+
+.tanvox-home-industries-ui-machines {
+  display: flex;
+  gap: 5px;
+  margin-top: 6px;
+}
+
+.tanvox-home-industries-ui-machines i {
+  width: 10px;
+  height: 10px;
+  border-radius: 3px;
+  background: #22c55e;
+}
+
+.tanvox-home-industries-ui-machines i.tanvox-home-industries-warn {
+  background: #f59e0b;
+  animation: tanvox-home-industries-blink 1.2s steps(2) infinite;
+}
+
+@media (max-width: 960px) {
+  .tanvox-home-industries-ind-row {
+    grid-template-columns: 34px 1fr 28px;
+    column-gap: 12px;
+  }
+  .tanvox-home-industries-ind-num {
+    padding-left: 0;
+  }
+  .tanvox-home-industries-ind-arrow {
+    padding-right: 0;
+  }
+}

@@ -1,0 +1,131 @@
+
+
+ .tanvox-about-core-values-container {
+  width: 100%;
+  max-width: var(--maxw);
+  margin: 0 auto;
+  padding: 0 var(--pad);
+}
+
+.tanvox-about-core-values-section {
+  padding: clamp(96px, 14vw, 100px) 0;
+  position: relative;
+}
+
+.tanvox-about-core-values-serif {
+  font-family: var(--serif);
+  font-style: italic;
+  font-weight: 400;
+  letter-spacing: -0.01em;
+}
+
+.tanvox-about-core-values-h2 {
+  font-size: clamp(2.3rem, 5.6vw, 4.8rem);
+  line-height: 1;
+  letter-spacing: -0.045em;
+  font-weight: 600;
+  max-width: 16ch;
+}
+
+.tanvox-about-core-values-h2 em {
+  color: var(--red-2);
+}
+
+.tanvox-about-core-values-light {
+  background: var(--paper);
+  color: var(--ink);
+}
+
+.tanvox-about-core-values-light .tanvox-about-core-values-h2 em {
+  color: var(--red);
+}
+
+.js .tanvox-about-core-values-reveal {
+  opacity: 0;
+  transform: translateY(40px);
+}
+
+@media (max-width: 640px) {
+  .tanvox-about-core-values-section {
+    padding: 88px 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .js .tanvox-about-core-values-reveal {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+.tanvox-about-core-values-values-head {
+  margin-bottom: clamp(40px, 5vw, 72px);
+}
+
+.tanvox-about-core-values-values-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  border-top: 1px solid rgba(11, 13, 18, 0.12);
+}
+
+.tanvox-about-core-values-value {
+  padding: 36px 32px 40px;
+  border-bottom: 1px solid rgba(11, 13, 18, 0.12);
+  border-right: 1px solid rgba(11, 13, 18, 0.12);
+}
+
+.tanvox-about-core-values-value:nth-child(3n) {
+  border-right: 0;
+}
+
+.tanvox-about-core-values-value:nth-child(3n + 1) {
+  padding-left: 0;
+}
+
+.tanvox-about-core-values-value svg {
+  width: 30px;
+  height: 30px;
+  fill: none;
+  stroke: var(--red);
+  stroke-width: 1.6;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  margin-bottom: 24px;
+}
+
+.tanvox-about-core-values-value h3 {
+  font-size: clamp(1.3rem, 1.8vw, 1.6rem);
+  font-weight: 600;
+  letter-spacing: -0.035em;
+  margin-bottom: 10px;
+}
+
+.tanvox-about-core-values-value p {
+  color: var(--ink-muted);
+  max-width: 34ch;
+}
+
+@media (max-width: 960px) {
+  .tanvox-about-core-values-values-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+  .tanvox-about-core-values-value,
+  .tanvox-about-core-values-value:nth-child(3n + 1) {
+    padding: 28px 24px 32px 0;
+    border-right: 0;
+  }
+  .tanvox-about-core-values-value:nth-child(2n) {
+    padding-left: 24px;
+    border-left: 1px solid rgba(11, 13, 18, 0.12);
+  }
+}
+
+@media (max-width: 640px) {
+  .tanvox-about-core-values-values-grid {
+    grid-template-columns: 1fr;
+  }
+  .tanvox-about-core-values-value:nth-child(2n) {
+    padding-left: 0;
+    border-left: 0;
+  }
+}

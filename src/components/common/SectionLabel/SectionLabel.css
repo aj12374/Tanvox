@@ -1,0 +1,45 @@
+
+
+.js .tanvox-common-section-label-reveal {
+  opacity: 0;
+  transform: translateY(40px);
+}
+
+.tanvox-common-section-label-section-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-family: var(--mono);
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  color: var(--muted);
+  margin-bottom: 28px;
+}
+
+.tanvox-common-section-label-section-label span {
+  color: var(--red-2);
+}
+
+.tanvox-common-section-label-section-label.tanvox-common-section-label-center {
+  display: flex;
+  justify-content: center;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .js .tanvox-common-section-label-reveal {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+:is(.tanvox-about-core-values-light, .tanvox-home-process-light)
+  .tanvox-common-section-label-section-label {
+  color: var(--ink-muted);
+}
+
+:is(.tanvox-about-core-values-light, .tanvox-home-process-light)
+  .tanvox-common-section-label-section-label
+  span {
+  color: var(--red);
+}

@@ -1,0 +1,185 @@
+
+
+ .tanvox-home-testimonials-container {
+  width: 100%;
+  max-width: var(--maxw);
+  margin: 0 auto;
+  padding: 0 var(--pad);
+}
+.tanvox-home-testimonials-section {
+  padding: clamp(96px, 14vw, 100px) 0;
+  position: relative;
+}
+.tanvox-home-testimonials-serif {
+  font-family: var(--serif);
+  font-style: italic;
+  font-weight: 400;
+  letter-spacing: -0.01em;
+}
+.tanvox-home-testimonials-h2 {
+  font-size: clamp(2.3rem, 5.6vw, 4.8rem);
+  line-height: 1;
+  letter-spacing: -0.045em;
+  font-weight: 600;
+  max-width: 16ch;
+}
+.tanvox-home-testimonials-h2 em {
+  color: var(--red-2);
+}
+.js .tanvox-home-testimonials-reveal {
+  opacity: 0;
+  transform: translateY(40px);
+}
+@media (max-width: 640px) {
+  .tanvox-home-testimonials-section {
+    padding: 88px 0;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .js .tanvox-home-testimonials-reveal {
+    opacity: 1;
+    transform: none;
+  }
+}
+/* ---------- Testimonials (auto-scrolling rows) ---------- */
+.tanvox-home-testimonials-testimonials {
+  overflow: hidden;
+  padding-bottom: clamp(80px, 10vw, 140px);
+}
+
+.tanvox-home-testimonials-testi-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  flex-wrap: wrap;
+  gap: 24px;
+  margin-bottom: 56px;
+}
+
+.tanvox-home-testimonials-testi-score {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 20px;
+  border-radius: 999px;
+  border: 1px solid var(--line-2);
+  background: rgba(255, 255, 255, 0.03);
+}
+
+.tanvox-home-testimonials-testi-score b {
+  font-size: 18px;
+  letter-spacing: -0.02em;
+}
+
+.tanvox-home-testimonials-testi-score small {
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.tanvox-home-testimonials-testi-rows {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 7%, #000 93%, transparent);
+  mask-image: linear-gradient(90deg, transparent, #000 7%, #000 93%, transparent);
+}
+
+.tanvox-home-testimonials-testi-marquee .tanvox-shared-marquee-band-marquee-track {
+  align-items: stretch;
+}
+
+.tanvox-home-testimonials-testi {
+  flex: 0 0 auto;
+  width: clamp(300px, 32vw, 440px);
+  margin-right: 20px;
+  padding: 30px;
+  border-radius: var(--radius);
+  border: 1px solid var(--line);
+  background: linear-gradient(180deg, var(--surface) 0%, var(--bg-2) 100%);
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  white-space: normal;
+  transition: border-color 0.4s var(--ease);
+}
+
+.tanvox-home-testimonials-testi:hover {
+  border-color: rgba(227, 38, 59, 0.4);
+}
+
+.tanvox-home-testimonials-stars {
+  color: #fbbf24;
+  letter-spacing: 3px;
+  font-size: 14px;
+}
+
+.tanvox-home-testimonials-testi blockquote {
+  font-size: clamp(1.05rem, 1.4vw, 1.25rem);
+  line-height: 1.5;
+  letter-spacing: -0.015em;
+  flex: 1;
+}
+
+.tanvox-home-testimonials-testi figcaption {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding-top: 20px;
+  border-top: 1px solid var(--line);
+}
+
+.tanvox-home-testimonials-ava {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  font-size: 13px;
+  font-weight: 600;
+  background: linear-gradient(135deg, var(--red-deep), var(--navy));
+  flex-shrink: 0;
+}
+
+.tanvox-home-testimonials-testi b {
+  display: block;
+  font-weight: 600;
+  font-size: 15px;
+}
+
+.tanvox-home-testimonials-testi small {
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.tanvox-home-testimonials-testi-hint {
+  margin-top: 28px;
+  text-align: center;
+  font-family: var(--mono);
+  font-size: 12px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+html:not(.js)
+  .tanvox-home-testimonials-testi-rows
+  .tanvox-home-testimonials-testi-marquee {
+  overflow-x: auto;
+}
+
+@media (hover: none) {
+  .tanvox-home-testimonials-testi-hint {
+    display: none;
+  }
+}
+
+@media (max-width: 640px) {
+  .tanvox-home-testimonials-testi {
+    width: 82vw;
+    padding: 24px;
+  }
+  .tanvox-home-testimonials-testi-head {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}

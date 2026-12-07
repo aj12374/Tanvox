@@ -1,0 +1,221 @@
+
+
+ .tanvox-about-about-hero-container {
+  width: 100%;
+  max-width: var(--maxw);
+  margin: 0 auto;
+  padding: 0 var(--pad);
+}
+.tanvox-about-about-hero-serif {
+  font-family: var(--serif);
+  font-style: italic;
+  font-weight: 400;
+  letter-spacing: -0.01em;
+}
+.tanvox-about-about-hero-hero-aura {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  background:
+    radial-gradient(40vw 40vw at 78% 45%, rgba(227, 38, 59, 0.22), transparent 60%),
+    radial-gradient(35vw 30vw at 95% 95%, rgba(91, 124, 255, 0.16), transparent 60%),
+    radial-gradient(30vw 30vw at 5% 0%, rgba(30, 44, 107, 0.45), transparent 60%);
+}
+.tanvox-about-about-hero-hero-gridlines {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  background-image: linear-gradient(var(--line) 1px, transparent 1px),
+    linear-gradient(90deg, var(--line) 1px, transparent 1px);
+  background-size: 88px 88px;
+  mask-image: radial-gradient(ellipse 70% 60% at 30% 40%, #000 20%, transparent 75%);
+  -webkit-mask-image: radial-gradient(ellipse 70% 60% at 30% 40%, #000 20%, transparent 75%);
+  opacity: 0.5;
+}
+.tanvox-about-about-hero-hero-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  align-self: flex-start;
+  padding: 8px 16px 8px 12px;
+  border-radius: 999px;
+  border: 1px solid var(--line-2);
+  background: rgba(255, 255, 255, 0.04);
+  backdrop-filter: blur(8px);
+  font-size: 13px;
+  font-weight: 500;
+  color: #cfd3dc;
+}
+.tanvox-about-about-hero-pulse {
+  position: relative;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--red-2);
+}
+.tanvox-about-about-hero-pulse::after {
+  content: "";
+  position: absolute;
+  inset: -4px;
+  border-radius: 50%;
+  border: 1px solid var(--red-2);
+  animation: tanvox-about-about-hero-pulse 2s var(--ease) infinite;
+}
+
+@keyframes tanvox-about-about-hero-pulse {
+  from { transform: scale(0.6); opacity: 1; }
+  to { transform: scale(2.2); opacity: 0; }
+}
+.tanvox-about-about-hero-hero-title {
+  font-size: clamp(3.2rem, 10.4vw, 10.5rem);
+  line-height: 0.9;
+  letter-spacing: -0.06em;
+  font-weight: 600;
+}
+.tanvox-about-about-hero-hero-title .tanvox-about-about-hero-line {
+  display: block;
+  overflow: hidden;
+  padding-bottom: 0.06em;
+  margin-bottom: -0.06em;
+}
+.tanvox-about-about-hero-hero-title .tanvox-about-about-hero-line-in {
+  display: inline-block;
+}
+.tanvox-about-about-hero-hero-title em {
+  color: transparent;
+  background: linear-gradient(100deg, var(--red-2) 10%, #ff8a7a 50%, var(--red) 90%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  padding-right: 0.06em;
+}
+.tanvox-about-about-hero-hero-title .tanvox-about-about-hero-dot {
+  color: var(--red);
+}
+.tanvox-about-about-hero-hero-copy {
+  max-width: 46ch;
+  font-size: clamp(1rem, 1.3vw, 1.15rem);
+  color: #b6bbc8;
+  line-height: 1.6;
+}
+.tanvox-about-about-hero-hero-ctas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+@media (max-width: 640px) {
+  .tanvox-about-about-hero-hero-title {
+    font-size: clamp(2.9rem, 14.5vw, 5rem);
+  }
+  .tanvox-about-about-hero-hero-ctas {
+    width: 100%;
+  }
+}
+/* ---------- About Hero ---------- */
+.tanvox-about-about-hero-page-hero {
+  position: relative;
+  padding: clamp(130px, 15vw, 190px) 0 clamp(40px, 5vw, 64px);
+  overflow: hidden;
+}
+
+.tanvox-about-about-hero-page-hero .tanvox-about-about-hero-container {
+  position: relative;
+  z-index: 2;
+}
+
+.tanvox-about-about-hero-page-hero .tanvox-about-about-hero-hero-eyebrow {
+  margin-bottom: 28px;
+}
+
+.tanvox-about-about-hero-page-hero .tanvox-about-about-hero-hero-title {
+  font-size: clamp(3rem, 9vw, 8.6rem);
+}
+
+.tanvox-about-about-hero-breadcrumb {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 28px;
+  font-family: var(--mono);
+  font-size: 12px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.tanvox-about-about-hero-breadcrumb a {
+  transition: color 0.3s;
+}
+
+.tanvox-about-about-hero-breadcrumb a:hover {
+  color: var(--text);
+}
+
+.tanvox-about-about-hero-breadcrumb [aria-current] {
+  color: var(--text);
+}
+
+.tanvox-about-about-hero-page-hero-grid {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  flex-wrap: wrap;
+  gap: 28px 64px;
+  margin-top: 36px;
+}
+
+.tanvox-about-about-hero-about-banner {
+  position: relative;
+  height: clamp(260px, 48vw, 620px);
+  margin-top: clamp(48px, 6vw, 80px);
+  border-radius: clamp(20px, 3vw, 32px);
+  overflow: hidden;
+  background: var(--surface);
+}
+
+.tanvox-about-about-hero-about-banner img {
+  position: absolute;
+  left: 0;
+  top: -10%;
+  width: 100%;
+  height: 120%;
+  object-fit: cover;
+  filter: saturate(0.9) brightness(0.78);
+}
+
+.tanvox-about-about-hero-about-banner::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, transparent 50%, rgba(6, 7, 11, 0.7));
+}
+
+.tanvox-about-about-hero-banner-badge {
+  position: absolute;
+  z-index: 2;
+  left: clamp(16px, 2.4vw, 28px);
+  bottom: clamp(16px, 2.4vw, 28px);
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 18px;
+  border-radius: 999px;
+  background: rgba(6, 7, 11, 0.55);
+  border: 1px solid var(--line-2);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  font-size: 14px;
+}
+
+.tanvox-about-about-hero-banner-badge i {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #22c55e;
+}
+
+@media (max-width: 640px) {
+  .tanvox-about-about-hero-page-hero .tanvox-about-about-hero-hero-title {
+    font-size: clamp(2.8rem, 13.5vw, 5rem);
+  }
+}

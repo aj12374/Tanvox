@@ -1,0 +1,53 @@
+
+
+ .tanvox-home-tech-stack-container {
+  width: 100%;
+  max-width: var(--maxw);
+  margin: 0 auto;
+  padding: 0 var(--pad);
+}
+.tanvox-home-tech-stack-section-sm {
+  padding: clamp(64px, 9vw, 100px) 0;
+}
+/* ---------- Stack ---------- */
+.tanvox-home-tech-stack-stack {
+  border-top: 1px solid var(--line);
+}
+
+.tanvox-home-tech-stack-stack .tanvox-common-section-label-section-label {
+  margin-bottom: 40px;
+}
+
+.tanvox-shared-marquee-band-marquee.tanvox-home-tech-stack-chips
+  + .tanvox-shared-marquee-band-marquee.tanvox-home-tech-stack-chips {
+  margin-top: 14px;
+}
+
+.tanvox-home-tech-stack-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 26px;
+  margin-right: 14px;
+  border-radius: 999px;
+  border: 1px solid var(--line-2);
+  font-size: clamp(1rem, 1.6vw, 1.35rem);
+  font-weight: 500;
+  letter-spacing: -0.02em;
+  background: rgba(255, 255, 255, 0.02);
+  transition: background 0.3s, color 0.3s, border-color 0.3s;
+}
+
+.tanvox-home-tech-stack-chip::before {
+  content: "";
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--red);
+}
+
+.tanvox-home-tech-stack-chip:hover {
+  background: #fff;
+  color: var(--ink);
+  border-color: #fff;
+}

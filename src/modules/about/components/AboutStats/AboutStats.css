@@ -1,0 +1,14 @@
+
+
+ .tanvox-about-about-stats-container {
+  width: 100%;
+  max-width: var(--maxw);
+  margin: 0 auto;
+  padding: 0 var(--pad);
+}
+.tanvox-about-about-stats-section-sm {
+  padding: clamp(64px, 9vw, 100px) 0;
+}
+.tanvox-about-about-stats-about-stats .tanvox-shared-stats-band-stats-band {
+  margin-top: 0;
+}

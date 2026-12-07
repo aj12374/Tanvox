@@ -1,0 +1,453 @@
+
+
+ .tanvox-home-why-tanvox-container {
+  width: 100%;
+  max-width: var(--maxw);
+  margin: 0 auto;
+  padding: 0 var(--pad);
+}
+.tanvox-home-why-tanvox-section {
+  padding: clamp(96px, 14vw, 100px) 0;
+  position: relative;
+}
+.tanvox-home-why-tanvox-serif {
+  font-family: var(--serif);
+  font-style: italic;
+  font-weight: 400;
+  letter-spacing: -0.01em;
+}
+.tanvox-home-why-tanvox-h2 {
+  font-size: clamp(2.3rem, 5.6vw, 4.8rem);
+  line-height: 1;
+  letter-spacing: -0.045em;
+  font-weight: 600;
+  max-width: 16ch;
+}
+.tanvox-home-why-tanvox-h2 em {
+  color: var(--red-2);
+}
+.js .tanvox-home-why-tanvox-reveal {
+  opacity: 0;
+  transform: translateY(40px);
+}
+@media (max-width: 640px) {
+  .tanvox-home-why-tanvox-section {
+    padding: 88px 0;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .js .tanvox-home-why-tanvox-reveal {
+    opacity: 1;
+    transform: none;
+  }
+}
+/* ---------- Why / Bento ---------- */
+.tanvox-home-why-tanvox-why-head {
+  margin-bottom: clamp(48px, 6vw, 80px);
+}
+
+.tanvox-home-why-tanvox-bento {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  grid-auto-rows: minmax(260px, auto);
+  gap: 16px;
+}
+
+.tanvox-home-why-tanvox-b-card {
+  position: relative;
+  padding: 32px;
+  border-radius: var(--radius);
+  background: var(--surface);
+  border: 1px solid var(--line);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  isolation: isolate;
+}
+
+.tanvox-home-why-tanvox-b-card::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: radial-gradient(
+    420px circle at var(--mx, 50%) var(--my, 50%),
+    rgba(255, 255, 255, 0.06),
+    transparent 50%
+  );
+  opacity: 0;
+  transition: opacity 0.4s;
+}
+
+.tanvox-home-why-tanvox-b-card:hover::after {
+  opacity: 1;
+}
+
+.tanvox-home-why-tanvox-b-card h3 {
+  font-size: clamp(1.35rem, 1.8vw, 1.7rem);
+  font-weight: 600;
+  letter-spacing: -0.035em;
+  line-height: 1.15;
+  margin-bottom: 8px;
+}
+
+.tanvox-home-why-tanvox-b-card p {
+  color: var(--muted);
+  font-size: 15px;
+  max-width: 40ch;
+}
+
+.tanvox-home-why-tanvox-b-security {
+  grid-column: span 3;
+  grid-row: span 2;
+  background: radial-gradient(120% 80% at 50% 0%, #2a0d14 0%, var(--surface) 60%);
+}
+
+.tanvox-home-why-tanvox-b-ai {
+  grid-column: span 3;
+  grid-row: span 2;
+  justify-content: space-between;
+}
+
+.tanvox-home-why-tanvox-b-team,
+.tanvox-home-why-tanvox-b-price {
+  grid-column: span 2;
+}
+
+.tanvox-home-why-tanvox-b-support {
+  grid-column: span 2;
+  background: var(--red);
+  border-color: var(--red);
+}
+
+.tanvox-home-why-tanvox-b-support p {
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.tanvox-home-why-tanvox-b-scale {
+  grid-column: span 6;
+  flex-direction: row;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 32px;
+  min-height: 220px;
+}
+
+.tanvox-home-why-tanvox-b-scale > h3,
+.tanvox-home-why-tanvox-b-scale > p {
+  position: relative;
+}
+
+.tanvox-home-why-tanvox-shield-viz {
+  position: relative;
+  flex: 1;
+  display: grid;
+  place-items: center;
+  min-height: 300px;
+}
+
+.tanvox-home-why-tanvox-shield-viz svg {
+  width: 96px;
+  height: 96px;
+  fill: none;
+  stroke: #fff;
+  stroke-width: 1.4;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  position: relative;
+  z-index: 2;
+  filter: drop-shadow(0 0 24px rgba(227, 38, 59, 0.8));
+}
+
+.tanvox-home-why-tanvox-ring {
+  position: absolute;
+  border-radius: 50%;
+  border: 1px solid rgba(227, 38, 59, 0.35);
+}
+
+.tanvox-home-why-tanvox-r1 {
+  width: 170px;
+  height: 170px;
+  animation: tanvox-home-why-tanvox-breathe 4s var(--ease) infinite;
+}
+
+.tanvox-home-why-tanvox-r2 {
+  width: 260px;
+  height: 260px;
+  border-style: dashed;
+  border-color: rgba(255, 255, 255, 0.12);
+  animation: spin 30s linear infinite;
+}
+
+.tanvox-home-why-tanvox-r3 {
+  width: 350px;
+  height: 350px;
+  border-color: rgba(255, 255, 255, 0.06);
+}
+
+@keyframes tanvox-home-why-tanvox-breathe {
+  50% {
+    transform: scale(1.08);
+    border-color: rgba(227, 38, 59, 0.7);
+  }
+}
+
+.tanvox-home-why-tanvox-scan {
+  position: absolute;
+  left: 10%;
+  right: 10%;
+  height: 60px;
+  top: 0;
+  background: linear-gradient(180deg, transparent, rgba(227, 38, 59, 0.18), transparent);
+  border-bottom: 1px solid rgba(227, 38, 59, 0.6);
+  animation: tanvox-home-why-tanvox-scan 3.6s var(--ease) infinite;
+}
+
+@keyframes tanvox-home-why-tanvox-scan {
+  0% {
+    top: 0;
+    opacity: 0;
+  }
+  15% {
+    opacity: 1;
+  }
+  85% {
+    opacity: 1;
+  }
+  100% {
+    top: calc(100% - 60px);
+    opacity: 0;
+  }
+}
+
+.tanvox-home-why-tanvox-terminal {
+  border-radius: 14px;
+  background: #07080d;
+  border: 1px solid var(--line-2);
+  overflow: hidden;
+  margin-bottom: 28px;
+  font-family: var(--mono);
+  font-size: 13px;
+}
+
+.tanvox-home-why-tanvox-t-bar {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 12px 14px;
+  border-bottom: 1px solid var(--line);
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.tanvox-home-why-tanvox-t-bar i {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: #2a2e3a;
+}
+
+.tanvox-home-why-tanvox-t-bar i:nth-child(1) {
+  background: #ff5f57;
+}
+
+.tanvox-home-why-tanvox-t-bar i:nth-child(2) {
+  background: #febc2e;
+}
+
+.tanvox-home-why-tanvox-t-bar i:nth-child(3) {
+  background: #28c840;
+}
+
+.tanvox-home-why-tanvox-t-bar span {
+  margin-left: 10px;
+}
+
+.tanvox-home-why-tanvox-t-body {
+  padding: 18px;
+  min-height: 230px;
+  line-height: 1.9;
+  color: #c3c8d3;
+}
+
+.tanvox-home-why-tanvox-t-lines div {
+  white-space: pre-wrap;
+}
+
+.tanvox-home-why-tanvox-t-lines .tanvox-home-why-tanvox-c-red {
+  color: var(--red-2);
+}
+
+.tanvox-home-why-tanvox-t-lines .tanvox-home-why-tanvox-c-green {
+  color: #4ade80;
+}
+
+.tanvox-home-why-tanvox-t-lines .tanvox-home-why-tanvox-c-dim {
+  color: #5c6272;
+}
+
+.tanvox-home-why-tanvox-t-lines .tanvox-home-why-tanvox-c-blue {
+  color: #8aa2ff;
+}
+
+.tanvox-home-why-tanvox-t-caret {
+  display: inline-block;
+  width: 8px;
+  height: 16px;
+  background: var(--red-2);
+  vertical-align: middle;
+  animation: blink 1s steps(2) infinite;
+}
+
+.tanvox-home-why-tanvox-avatars {
+  display: flex;
+  margin-bottom: auto;
+  padding-bottom: 28px;
+}
+
+.tanvox-home-why-tanvox-avatars span {
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  font-size: 13px;
+  font-weight: 600;
+  border: 3px solid var(--surface);
+  margin-left: -12px;
+  background: linear-gradient(135deg, var(--navy), var(--blue));
+}
+
+.tanvox-home-why-tanvox-avatars span:first-child {
+  margin-left: 0;
+  background: linear-gradient(135deg, var(--red-deep), var(--red));
+}
+
+.tanvox-home-why-tanvox-avatars span:nth-child(3) {
+  background: linear-gradient(135deg, #444a5a, #7a8194);
+}
+
+.tanvox-home-why-tanvox-avatars span:last-child {
+  background: var(--text);
+  color: var(--ink);
+}
+
+.tanvox-home-why-tanvox-price-pill {
+  display: inline-flex;
+  align-self: flex-start;
+  padding: 5px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid var(--line);
+  margin-bottom: auto;
+  position: relative;
+}
+
+.tanvox-home-why-tanvox-price-pill span {
+  padding: 8px 16px;
+  font-size: 13px;
+  border-radius: 999px;
+  position: relative;
+  z-index: 1;
+  transition: color 0.4s;
+  color: var(--muted);
+}
+
+.tanvox-home-why-tanvox-price-pill span.tanvox-home-why-tanvox-on {
+  color: var(--ink);
+}
+
+.tanvox-home-why-tanvox-price-pill::before {
+  content: "";
+  position: absolute;
+  top: 5px;
+  bottom: 5px;
+  left: var(--pl, 5px);
+  width: var(--pw, 60px);
+  border-radius: 999px;
+  background: #fff;
+  transition: left 0.6s var(--ease), width 0.6s var(--ease);
+}
+
+.tanvox-home-why-tanvox-big-num {
+  font-size: clamp(4rem, 7vw, 6.4rem);
+  font-weight: 600;
+  letter-spacing: -0.07em;
+  line-height: 0.85;
+  margin-bottom: auto;
+}
+
+.tanvox-home-why-tanvox-big-num small {
+  font-size: 0.45em;
+  letter-spacing: -0.03em;
+  opacity: 0.8;
+}
+
+.tanvox-home-why-tanvox-bars {
+  display: flex;
+  align-items: flex-end;
+  gap: 10px;
+  height: 150px;
+  flex: 1;
+  max-width: 560px;
+}
+
+.tanvox-home-why-tanvox-bars i {
+  flex: 1;
+  border-radius: 8px 8px 2px 2px;
+  background: linear-gradient(180deg, var(--red-2), var(--red-deep));
+  height: 10%;
+  transform-origin: bottom;
+}
+
+.tanvox-home-why-tanvox-b-scale-copy {
+  max-width: 360px;
+}
+
+@media (max-width: 960px) {
+  .tanvox-home-why-tanvox-bento {
+    grid-template-columns: 1fr 1fr;
+  }
+  .tanvox-home-why-tanvox-b-security,
+  .tanvox-home-why-tanvox-b-ai {
+    grid-column: span 2;
+    grid-row: auto;
+  }
+  .tanvox-home-why-tanvox-b-team,
+  .tanvox-home-why-tanvox-b-price {
+    grid-column: span 1;
+  }
+  .tanvox-home-why-tanvox-b-support {
+    grid-column: span 2;
+  }
+  .tanvox-home-why-tanvox-b-scale {
+    grid-column: span 2;
+  }
+}
+
+@media (max-width: 640px) {
+  .tanvox-home-why-tanvox-bento {
+    grid-template-columns: 1fr;
+  }
+  .tanvox-home-why-tanvox-b-security,
+  .tanvox-home-why-tanvox-b-ai,
+  .tanvox-home-why-tanvox-b-team,
+  .tanvox-home-why-tanvox-b-price,
+  .tanvox-home-why-tanvox-b-support,
+  .tanvox-home-why-tanvox-b-scale {
+    grid-column: span 1;
+  }
+  .tanvox-home-why-tanvox-b-scale {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .tanvox-home-why-tanvox-bars {
+    max-width: none;
+    height: 110px;
+  }
+  .tanvox-home-why-tanvox-shield-viz {
+    min-height: 260px;
+    transform: scale(0.85);
+  }
+}

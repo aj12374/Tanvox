@@ -1,0 +1,89 @@
+
+
+ .tanvox-common-button-btn {
+  --h: 56px;
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  height: var(--h);
+  padding: 0 28px;
+  border-radius: 999px;
+  font-weight: 600;
+  font-size: 15px;
+  letter-spacing: -0.01em;
+  overflow: hidden;
+  isolation: isolate;
+  white-space: nowrap;
+  transition: color 0.4s var(--ease), border-color 0.4s var(--ease);
+}
+
+.tanvox-common-button-btn svg {
+  width: 18px;
+  height: 18px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  transition: transform 0.5s var(--ease);
+}
+
+.tanvox-common-button-btn:hover svg {
+  transform: translateX(4px);
+}
+
+.tanvox-common-button-btn::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  border-radius: inherit;
+  transform: translateY(101%);
+  transition: transform 0.55s var(--ease);
+}
+
+.tanvox-common-button-btn:hover::before {
+  transform: translateY(0);
+}
+
+.tanvox-common-button-btn-primary {
+  background: var(--red);
+  color: #fff;
+  box-shadow: 0 10px 40px -10px rgba(227, 38, 59, 0.7);
+}
+
+.tanvox-common-button-btn-primary::before {
+  background: #fff;
+}
+
+.tanvox-common-button-btn-primary:hover {
+  color: var(--ink);
+}
+
+.tanvox-common-button-btn-ghost {
+  border: 1px solid var(--line-2);
+  color: var(--text);
+  background: rgba(255, 255, 255, 0.03);
+  backdrop-filter: blur(10px);
+}
+
+.tanvox-common-button-btn-ghost::before {
+  background: var(--text);
+}
+
+.tanvox-common-button-btn-ghost:hover {
+  color: var(--ink);
+  border-color: var(--text);
+}
+
+.tanvox-common-button-btn-sm {
+  --h: 44px;
+  padding: 0 20px;
+  font-size: 14px;
+}
+
+.tanvox-common-button-btn-block {
+  width: 100%;
+}

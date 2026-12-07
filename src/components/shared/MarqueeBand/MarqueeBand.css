@@ -1,0 +1,49 @@
+
+
+ .tanvox-shared-marquee-band-serif {
+  font-family: var(--serif);
+  font-style: italic;
+  font-weight: 400;
+  letter-spacing: -0.01em;
+}
+/* ---------- Marquee band ---------- */
+.tanvox-shared-marquee-band-band {
+  padding: 28px 0;
+  border-block: 1px solid var(--line);
+  background: var(--bg-2);
+  overflow: hidden;
+  position: relative;
+}
+
+.tanvox-shared-marquee-band-marquee {
+  display: flex;
+  overflow: hidden;
+  white-space: nowrap;
+  user-select: none;
+}
+
+.tanvox-shared-marquee-band-marquee-track {
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+  will-change: transform;
+}
+
+.tanvox-shared-marquee-band-band .tanvox-shared-marquee-band-marquee-track span {
+  font-size: clamp(1.8rem, 4.4vw, 1.6rem);
+  font-weight: 600;
+  letter-spacing: -0.04em;
+  padding: 0 28px;
+  line-height: 1.1;
+}
+
+.tanvox-shared-marquee-band-band .tanvox-shared-marquee-band-marquee-track span.tanvox-shared-marquee-band-serif {
+  font-weight: 400;
+  color: var(--red-2);
+}
+
+.tanvox-shared-marquee-band-band .tanvox-shared-marquee-band-marquee-track i {
+  font-style: normal;
+  color: var(--red);
+  font-size: clamp(1.2rem, 2.4vw, 2rem);
+}

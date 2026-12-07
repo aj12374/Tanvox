@@ -1,0 +1,66 @@
+
+
+ .tanvox-shared-cta-title-container {
+  width: 100%;
+  max-width: var(--maxw);
+  margin: 0 auto;
+  padding: 0 var(--pad);
+}
+.tanvox-shared-cta-title-serif {
+  font-family: var(--serif);
+  font-style: italic;
+  font-weight: 400;
+  letter-spacing: -0.01em;
+}
+
+.tanvox-shared-cta-title-section {
+  padding: clamp(96px, 14vw, 100px) 0;
+  position: relative;
+}
+
+.tanvox-shared-cta-title-cta-line {
+  display: block;
+}
+
+@media (max-width: 640px) {
+  .tanvox-shared-cta-title-section {
+    padding: 88px 0;
+  }
+}
+
+/* ---------- CTA / Contact ---------- */
+.tanvox-shared-cta-title-cta {
+  overflow: hidden;
+  border-top: 1px solid var(--line);
+}
+
+.tanvox-shared-cta-title-cta-aura {
+  position: absolute;
+  left: 50%;
+  top: 0;
+  width: 120vw;
+  height: 80vw;
+  max-height: 1100px;
+  transform: translateX(-50%);
+  background: radial-gradient(closest-side, rgba(227, 38, 59, 0.28), transparent 70%);
+  pointer-events: none;
+  z-index: 0;
+}
+
+.tanvox-shared-cta-title-cta .tanvox-shared-cta-title-container {
+  position: relative;
+  z-index: 1;
+}
+
+.tanvox-shared-cta-title-cta-title {
+  font-size: clamp(3.4rem, 13vw, 13rem);
+  line-height: 0.88;
+  letter-spacing: -0.065em;
+  font-weight: 600;
+  text-align: center;
+  margin-bottom: clamp(64px, 8vw, 120px);
+}
+
+.tanvox-shared-cta-title-cta-title em {
+  color: var(--red-2);
+}

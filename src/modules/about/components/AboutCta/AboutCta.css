@@ -1,0 +1,24 @@
+
+
+ .js .tanvox-about-about-cta-reveal {
+  opacity: 0;
+  transform: translateY(40px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .js .tanvox-about-about-cta-reveal {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+.tanvox-about-about-cta-about-cta .tanvox-shared-cta-title-cta-title {
+  margin-bottom: 40px;
+}
+
+.tanvox-about-about-cta-about-cta-actions {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}

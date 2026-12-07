@@ -1,0 +1,124 @@
+
+
+ .tanvox-about-our-story-container {
+  width: 100%;
+  max-width: var(--maxw);
+  margin: 0 auto;
+  padding: 0 var(--pad);
+}
+
+.tanvox-about-our-story-section {
+  padding: clamp(96px, 14vw, 100px) 0;
+  position: relative;
+}
+
+.tanvox-about-our-story-serif {
+  font-family: var(--serif);
+  font-style: italic;
+  font-weight: 400;
+  letter-spacing: -0.01em;
+}
+
+.tanvox-about-our-story-h2 {
+  font-size: clamp(2.3rem, 5.6vw, 4.8rem);
+  line-height: 1;
+  letter-spacing: -0.045em;
+  font-weight: 600;
+  max-width: 16ch;
+}
+
+.tanvox-about-our-story-h2 em {
+  color: var(--red-2);
+}
+
+.js .tanvox-about-our-story-reveal {
+  opacity: 0;
+  transform: translateY(40px);
+}
+
+@media (max-width: 640px) {
+  .tanvox-about-our-story-section {
+    padding: 88px 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .js .tanvox-about-our-story-reveal {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+.tanvox-about-our-story-story-grid {
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: clamp(40px, 6vw, 100px);
+  align-items: start;
+}
+
+.tanvox-about-our-story-story-text {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.tanvox-about-our-story-story-text .tanvox-common-section-label-section-label {
+  margin-bottom: 0;
+}
+
+.tanvox-about-our-story-story-text .tanvox-about-our-story-h2 {
+  max-width: 17ch;
+  margin-bottom: 8px;
+}
+
+.tanvox-about-our-story-story-text p {
+  color: #c2c7d2;
+  font-size: clamp(1.02rem, 1.25vw, 1.15rem);
+  line-height: 1.7;
+  max-width: 60ch;
+}
+
+.tanvox-about-our-story-facts {
+  position: sticky;
+  top: 120px;
+  border-top: 1px solid var(--line);
+}
+
+.tanvox-about-our-story-facts li {
+  display: grid;
+  grid-template-columns: 130px 1fr;
+  gap: 16px;
+  padding: 20px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.tanvox-about-our-story-facts .tanvox-about-our-story-k {
+  font-family: var(--mono);
+  font-size: 12px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--muted);
+  padding-top: 3px;
+}
+
+.tanvox-about-our-story-facts .tanvox-about-our-story-v {
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+@media (max-width: 960px) {
+  .tanvox-about-our-story-story-grid {
+    grid-template-columns: 1fr;
+  }
+  .tanvox-about-our-story-facts {
+    position: relative;
+    top: 0;
+  }
+}
+
+@media (max-width: 640px) {
+  .tanvox-about-our-story-facts li {
+    grid-template-columns: 1fr;
+    gap: 6px;
+  }
+}

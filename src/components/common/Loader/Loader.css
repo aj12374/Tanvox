@@ -1,0 +1,107 @@
+
+
+ /* ---------- Preloader ---------- */
+.tanvox-common-loader-preloader {
+  display: none;
+}
+
+.js .tanvox-common-loader-preloader {
+  position: fixed;
+  inset: 0;
+  z-index: 10000;
+  background: var(--bg);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: var(--pad);
+  clip-path: inset(0% 0% 0% 0%);
+}
+
+.tanvox-common-loader-pl-top {
+  display: flex;
+  gap: 24px;
+  font-family: var(--mono);
+  font-size: 12px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.tanvox-common-loader-pl-tag {
+  opacity: 0;
+}
+
+.tanvox-common-loader-pl-center {
+  flex: 1;
+  display: grid;
+  place-items: center;
+}
+
+.tanvox-common-loader-pl-logo {
+  overflow: hidden;
+  width: min(72vw, 560px);
+  padding: 2% 0;
+}
+
+.tanvox-common-loader-pl-logo img {
+  width: 100%;
+  height: auto;
+  transform: translateY(110%);
+}
+
+.tanvox-common-loader-pl-bottom {
+  display: flex;
+  align-items: flex-end;
+  gap: 32px;
+}
+
+.tanvox-common-loader-pl-bar {
+  flex: 1;
+  height: 1px;
+  background: var(--line-2);
+  margin-bottom: 14px;
+  overflow: hidden;
+}
+
+.tanvox-common-loader-pl-bar i {
+  display: block;
+  height: 100%;
+  background: var(--red);
+  transform-origin: 0 50%;
+  transform: scaleX(0);
+}
+
+.tanvox-common-loader-pl-count {
+  font-size: clamp(2.5rem, 7vw, 6rem);
+  font-weight: 300;
+  letter-spacing: -0.05em;
+  line-height: 0.9;
+  font-variant-numeric: tabular-nums;
+  min-width: 3.2ch;
+  text-align: right;
+}
+
+/* ---------- Page transition curtain ---------- */
+.tanvox-common-loader-curtain {
+  position: fixed;
+  inset: 0;
+  z-index: 10001;
+  display: grid;
+  place-items: center;
+  background: var(--bg-2);
+  pointer-events: none;
+  clip-path: inset(100% 0% 0% 0%);
+}
+
+.tanvox-common-loader-curtain img {
+  width: min(46vw, 260px);
+  height: auto;
+}
+
+.js.tanvox-common-loader-is-return .tanvox-common-loader-curtain {
+  clip-path: inset(0% 0% 0% 0%);
+}
+
+.js.tanvox-common-loader-is-return .tanvox-common-loader-preloader {
+  display: none !important;
+}
