@@ -1,0 +1,101 @@
+
+.tanvox-where-start {
+  padding: 110px var(--pad);
+  background: var(--bg);
+  color: var(--text);
+}
+
+.tanvox-where-start-container {
+  max-width: 1050px;
+  margin: 0 auto;
+}
+
+.tanvox-where-start-heading {
+  max-width: 700px;
+  margin-bottom: 45px;
+}
+
+.tanvox-where-start-heading > span {
+  color: var(--red-2);
+  font-family: var(--mono);
+  font-size: 12px;
+  letter-spacing: 3px;
+}
+
+.tanvox-where-start-heading h2 {
+  margin: 18px 0;
+  font-size: clamp(35px, 5vw, 55px);
+}
+
+.tanvox-where-start-heading p {
+  color: var(--muted);
+  line-height: 1.8;
+}
+
+.tanvox-where-start-list {
+  display: flex;
+  flex-direction: column;
+}
+
+.tanvox-where-start-item {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  padding: 25px 15px;
+  border-bottom: 1px solid var(--line);
+  color: var(--text);
+  transition: all 0.35s var(--ease);
+}
+
+.tanvox-where-start-item:hover {
+  padding-left: 28px;
+  background: var(--surface);
+}
+
+.tanvox-where-start-number {
+  color: var(--red-2);
+  font-family: var(--mono);
+  font-size: 14px;
+}
+
+.tanvox-where-start-content {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.tanvox-where-start-content strong {
+  font-size: 19px;
+  font-weight: 500;
+}
+
+.tanvox-where-start-content small {
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.tanvox-where-start-arrow {
+  color: var(--red-2);
+  font-size: 23px;
+  transition: transform 0.3s ease;
+}
+
+.tanvox-where-start-item:hover
+.tanvox-where-start-arrow {
+  transform: translate(5px, -5px);
+}
+
+@media (max-width: 600px) {
+  .tanvox-where-start {
+    padding: 75px var(--pad);
+  }
+
+  .tanvox-where-start-item {
+    gap: 15px;
+  }
+
+  .tanvox-where-start-content strong {
+    font-size: 15px;
+  }
+}

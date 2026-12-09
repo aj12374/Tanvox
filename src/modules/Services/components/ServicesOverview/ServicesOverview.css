@@ -1,0 +1,361 @@
+
+/* =========================================
+   SERVICES GRID SECTION
+========================================= */
+
+.tanvox-services-grid-section {
+  position: relative;
+  width: 100%;
+  padding: 110px var(--pad);
+  background: var(--bg);
+  color: var(--text);
+  overflow: hidden;
+}
+
+.tanvox-services-grid-container {
+  width: 100%;
+  max-width: var(--maxw);
+  margin: 0 auto;
+}
+
+/* =========================================
+   SECTION HEADING
+========================================= */
+
+.tanvox-services-grid-heading {
+  max-width: 780px;
+  margin-bottom: 55px;
+}
+
+.tanvox-services-grid-eyebrow {
+  display: inline-block;
+  margin-bottom: 20px;
+  color: var(--red-2);
+  font-family: var(--mono);
+  font-size: 12px;
+  letter-spacing: 3px;
+}
+
+.tanvox-services-grid-heading h2 {
+  max-width: 750px;
+  margin-bottom: 22px;
+  color: var(--text);
+  font-family: var(--font);
+  font-size: clamp(36px, 5vw, 62px);
+  font-weight: 700;
+  line-height: 1.12;
+  letter-spacing: -2px;
+}
+
+.tanvox-services-grid-heading h2 span {
+  color: var(--red);
+}
+
+.tanvox-services-grid-heading p {
+  max-width: 650px;
+  color: var(--muted);
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+/* =========================================
+   SERVICES GRID
+========================================= */
+
+.tanvox-services-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+  align-items: stretch;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* =========================================
+   SERVICE CARD
+========================================= */
+
+.tanvox-service-card {
+  min-width: 0;
+  overflow: hidden;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  transition:
+    transform 0.45s var(--ease),
+    border-color 0.45s var(--ease),
+    background 0.45s var(--ease),
+    box-shadow 0.45s var(--ease);
+}
+
+.tanvox-service-card:hover {
+  transform: translateY(-8px);
+  background: var(--surface-2);
+  border-color: rgba(227, 38, 59, 0.45);
+  box-shadow: 0 25px 60px rgba(0, 0, 0, 0.3);
+}
+
+.tanvox-service-card-link {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  color: inherit;
+  text-decoration: none;
+}
+
+/* =========================================
+   SERVICE CARD IMAGE
+========================================= */
+
+.tanvox-service-card-image {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  max-height: 190px;
+  overflow: hidden;
+  background: var(--surface-2);
+}
+
+.tanvox-service-card-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  transition:
+    transform 0.8s var(--ease),
+    filter 0.8s var(--ease);
+}
+
+.tanvox-service-card:hover .tanvox-service-card-image img {
+  transform: scale(1.08);
+  filter: saturate(1.15) brightness(1.05);
+}
+
+/* =========================================
+   SERVICE CARD CONTENT
+========================================= */
+
+.tanvox-service-card-content {
+  position: relative;
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  padding: 24px;
+}
+
+.tanvox-service-card-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  margin-bottom: 20px;
+  background: var(--red);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 13px;
+  color: #fff;
+  font-size: 23px;
+  transition:
+    transform 0.4s var(--ease),
+    background 0.4s var(--ease);
+}
+
+.tanvox-service-card:hover .tanvox-service-card-icon {
+  transform: rotate(-7deg) scale(1.08);
+  background: var(--red-2);
+}
+
+.tanvox-service-card-content h3 {
+  margin-bottom: 12px;
+  color: var(--text);
+  font-family: var(--font);
+  font-size: 19px;
+  font-weight: 650;
+  line-height: 1.4;
+}
+
+.tanvox-service-card-content p {
+  min-height: 75px;
+  margin-bottom: 20px;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+/* =========================================
+   SERVICE FEATURES
+========================================= */
+
+.tanvox-service-card-content ul {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin: 0 0 22px;
+  padding: 0;
+  list-style: none;
+}
+
+.tanvox-service-card-content ul li {
+  position: relative;
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.6;
+  transition: color 0.3s ease;
+}
+
+.tanvox-service-card-content ul li::before {
+  content: "→";
+  flex-shrink: 0;
+  color: var(--red-2);
+  font-size: 14px;
+}
+
+.tanvox-service-card-content ul li:hover {
+  color: var(--text);
+}
+
+/* =========================================
+   SERVICE CARD LINK / ARROW
+========================================= */
+
+.tanvox-service-card-arrow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  margin-top: auto;
+  padding-top: 19px;
+  border-top: 1px solid var(--line);
+  color: var(--text);
+  font-size: 14px;
+  font-weight: 600;
+  transition: color 0.3s ease;
+}
+
+.tanvox-service-card-arrow::after {
+  content: "↗";
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  background: rgba(227, 38, 59, 0.12);
+  border: 1px solid rgba(227, 38, 59, 0.2);
+  border-radius: 50%;
+  color: var(--red-2);
+  font-size: 19px;
+  transition:
+    background 0.3s ease,
+    color 0.3s ease,
+    transform 0.3s ease;
+}
+
+.tanvox-service-card-link:hover .tanvox-service-card-arrow {
+  color: var(--red-2);
+}
+
+.tanvox-service-card-link:hover .tanvox-service-card-arrow::after {
+  background: var(--red);
+  color: #fff;
+  transform: translate(3px, -3px);
+}
+
+/* =========================================
+   SCROLL REVEAL ANIMATION
+========================================= */
+
+/* Initial hidden state */
+
+.tanvox-services-grid-reveal {
+  opacity: 0;
+  transform: translateY(45px);
+  transition:
+    opacity 0.8s ease,
+    transform 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+  transition-delay: var(--reveal-delay, 0ms);
+  will-change: opacity, transform;
+}
+
+/* Reveal visible elements */
+
+.tanvox-services-grid-reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Heading animation */
+
+.tanvox-services-grid-heading.tanvox-services-grid-reveal {
+  transform: translateY(35px);
+}
+
+.tanvox-services-grid-heading.tanvox-services-grid-reveal.is-visible {
+  transform: translateY(0);
+}
+
+/* =========================================
+   RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 1100px) {
+  .tanvox-services-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+  }
+}
+
+@media (max-width: 700px) {
+  .tanvox-services-grid-section {
+    padding: 75px var(--pad);
+  }
+
+  .tanvox-services-grid {
+    grid-template-columns: 1fr;
+    gap: 22px;
+  }
+
+  .tanvox-services-grid-heading {
+    margin-bottom: 38px;
+  }
+
+  .tanvox-services-grid-heading h2 {
+    font-size: clamp(34px, 9vw, 46px);
+    letter-spacing: -1px;
+  }
+
+  .tanvox-services-grid-heading p {
+    font-size: 14px;
+  }
+
+  .tanvox-service-card-content {
+    padding: 22px;
+  }
+
+  .tanvox-service-card-content p {
+    min-height: auto;
+  }
+}
+
+/* =========================================
+   ACCESSIBILITY
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  .tanvox-services-grid-reveal,
+  .tanvox-services-grid-reveal.is-visible,
+  .tanvox-service-card,
+  .tanvox-service-card-image img,
+  .tanvox-service-card-icon,
+  .tanvox-service-card-arrow,
+  .tanvox-service-card-arrow::after {
+    opacity: 1;
+    transform: none;
+    transition: none;
+    animation: none;
+    will-change: auto;
+  }
+}
