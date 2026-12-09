@@ -8,7 +8,7 @@ export const SITE_META = {
 
 export const PRIMARY_NAV_LINKS = [
   { label: 'About', to: '/about', hashId: null },
-  { label: 'Services', to: '/#services', hashId: 'services' },
+  { label: 'Services', to: '/services', hashId: 'services' },
   { label: 'Industries', to: '/#industries', hashId: 'industries' },
   { label: 'Process', to: '/#process', hashId: 'process' },
   { label: 'Why Tanvox', to: '/#why', hashId: 'why' },
@@ -16,7 +16,7 @@ export const PRIMARY_NAV_LINKS = [
 
 export const MOBILE_MENU_LINKS = [
   { num: '01', label: 'About us', to: '/about' },
-  { num: '02', label: 'Services', to: '/#services' },
+  { num: '02', label: 'Services', to: '/services' },
   { num: '03', label: 'Industries', to: '/#industries' },
   { num: '04', label: 'Process', to: '/#process' },
   { num: '05', label: 'Contact', to: '/#contact' },
@@ -32,17 +32,18 @@ export const FOOTER_COLUMNS = [
   {
     title: 'Services',
     links: [
-      { label: 'Web Applications', to: '/#services' },
-      { label: 'Mobile Apps', to: '/#services' },
-      { label: 'AI & Automation', to: '/#services' },
-      { label: 'Cyber Security', to: '/#services' },
-      { label: 'CRM & ERP', to: '/#services' },
+      { label: 'Web Applications', to: '/services' },
+      { label: 'Mobile Apps', to: '/services' },
+      { label: 'AI & Automation', to: '/services' },
+      { label: 'Cyber Security', to: '/services' },
+      { label: 'CRM & ERP', to: '/services' },
     ],
   },
   {
     title: 'Company',
     links: [
       { label: 'About us', to: '/about' },
+      { label: 'Services', to: '/services' },
       { label: 'Process', to: '/#process' },
       { label: 'Why Tanvox', to: '/#why' },
       { label: 'FAQ', to: '/#faq' },

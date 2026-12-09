@@ -1,0 +1,34 @@
+
+.tanvox-services-page {
+  width: 100%;
+  min-height: 100vh;
+  overflow: hidden;
+  background: #ffffff;
+}
+
+.tanvox-services-page * {
+  box-sizing: border-box;
+}
+
+.tanvox-services-page a {
+  cursor: pointer;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .tanvox-services-page *,
+  .tanvox-services-page *::before,
+  .tanvox-services-page *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+
+.tanvox-services-page {
+  width: 100%;
+  min-height: 100vh;
+  background: var(--bg);
+  color: var(--text);
+  overflow: hidden;
+}
