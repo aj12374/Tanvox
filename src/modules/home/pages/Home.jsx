@@ -5,7 +5,6 @@ import { CAPABILITIES_MARQUEE } from '../data/homeData';
 import { Hero } from '../components/Hero/Hero';
 import { WhoWeAre } from '../components/WhoWeAre/WhoWeAre';
 import { Services } from '../components/Services/Services';
-import { Industries } from '../components/Industries/Industries';
 import { Process } from '../components/Process/Process';
 import { WhyTanvox } from '../components/WhyTanvox/WhyTanvox';
 import { TechStack } from '../components/TechStack/TechStack';
@@ -29,8 +28,6 @@ export function Home() {
       <MarqueeBand items={CAPABILITIES_MARQUEE} ariaLabel="Capabilities" speed={1} />
       <WhoWeAre />
       <Services />
-      <Industries />
-      <Process />
       <WhyTanvox />
       <TechStack />
       <Testimonials />
